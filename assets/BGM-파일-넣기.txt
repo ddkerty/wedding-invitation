@@ -1,0 +1,4 @@
+합법적으로 보유한 Brian Crain - Butterfly Waltz 음원을 이 폴더에 넣고
+파일 이름을 bgm.mp3 로 변경해 주세요.
+
+최종 경로: assets/bgm.mp3

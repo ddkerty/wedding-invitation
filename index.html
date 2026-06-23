@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f4f1" />
+    <meta name="description" content="박현진과 이미라의 결혼식에 초대합니다. 2026년 9월 12일 토요일 오전 10시 40분" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta property="og:title" content="박현진 · 이미라 결혼합니다" />
+    <meta property="og:description" content="2026.09.12 SAT 10:40 AM · 월드컵컨벤션 임페리얼볼룸 홀" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hyunjin-mira-wedding.website/" />
+    <meta property="og:image" content="https://hyunjin-mira-wedding.website/assets/original-invitation.png" />
+    <link rel="canonical" href="https://hyunjin-mira-wedding.website/" />
+    <title>박현진 · 이미라의 결혼식</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="firebase-config.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient-glow ambient-glow--one" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow--two" aria-hidden="true"></div>
+
+    <div class="welcome" id="welcome" role="dialog" aria-labelledby="welcomeTitle" aria-modal="true">
+      <div class="welcome__line" aria-hidden="true"></div>
+      <p class="eyebrow">WEDDING INVITATION</p>
+      <h1 id="welcomeTitle">현진 그리고 미라</h1>
+      <p class="welcome__date">2026 · 09 · 12</p>
+      <button class="button button--filled welcome__open" id="openWithMusic" type="button">
+        음악과 함께 초대장 열기
+      </button>
+      <button class="welcome__quiet" id="openQuietly" type="button">조용히 보기</button>
+    </div>
+
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <main class="invitation-shell">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero__art" id="heroArt" aria-hidden="true"></div>
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__top">
+          <p class="eyebrow eyebrow--light">WE ARE GETTING MARRIED</p>
+          <p class="hero__date-top">2026. 09. 12</p>
+        </div>
+        <div class="hero__bottom">
+          <h1 id="heroTitle"><span>박현진</span><i></i><span>이미라</span></h1>
+          <p>토요일 오전 10시 40분</p>
+          <p>월드컵컨벤션 임페리얼볼룸 홀</p>
+        </div>
+        <div class="hero__scroll" aria-hidden="true"><span></span>SCROLL</div>
+      </section>
+
+      <section class="section section--greeting">
+        <div class="section-heading reveal">
+          <p class="eyebrow">INVITATION</p>
+          <h2>소중한 분들을 초대합니다</h2>
+        </div>
+        <div class="greeting-copy reveal">
+          <p>같은 곳을 바라보며<br />함께 웃을 수 있는 사람을 만났습니다.</p>
+          <p>서로에게 가장 편안한 사람이 되어<br />같은 계절을 걸어가려 합니다.</p>
+          <p>저희 두 사람의 새로운 시작에<br />따뜻한 마음으로 축복해 주시면<br />감사하겠습니다.</p>
+        </div>
+
+        <div class="portrait-card reveal" aria-label="두 사람이 손을 맞잡은 흑백 사진">
+          <div class="portrait-card__photo"></div>
+          <p>서로의 가장 다정한 편이 되겠습니다.</p>
+        </div>
+
+        <div class="family reveal">
+          <p><span>故 박기수 · 정미화</span><small>의 아들</small><strong>박현진</strong></p>
+          <p><span>이강일 · 이근숙</span><small>의 딸</small><strong>이미라</strong></p>
+        </div>
+      </section>
+
+      <div class="botanical-divider reveal" aria-hidden="true">
+        <svg viewBox="0 0 70 92" role="img">
+          <path d="M34 88C36 66 33 42 39 12" />
+          <path d="M36 67C23 62 20 52 19 43C30 46 36 54 36 67Z" />
+          <path d="M37 52C49 47 53 38 54 29C44 32 38 40 37 52Z" />
+          <path d="M38 36C29 31 27 23 28 16C36 19 40 26 38 36Z" />
+        </svg>
+      </div>
+
+      <section class="section section--date">
+        <div class="section-heading reveal">
+          <p class="eyebrow">THE WEDDING DAY</p>
+          <h2>2026. 09. 12</h2>
+          <p class="section-heading__sub">토요일 오전 10시 40분</p>
+        </div>
+
+        <div class="calendar reveal" aria-label="2026년 9월 달력">
+          <div class="calendar__week calendar__head">
+            <span class="sun">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+          </div>
+          <div class="calendar__grid">
+            <span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+            <span class="sun">6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span class="wedding-day">12<i>우리의 날</i></span>
+            <span class="sun">13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+            <span class="sun">20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
+            <span class="sun">27</span><span>28</span><span>29</span><span>30</span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="countdown reveal" id="countdown" aria-label="결혼식까지 남은 시간">
+          <div><strong id="days">00</strong><span>DAYS</span></div>
+          <i>:</i>
+          <div><strong id="hours">00</strong><span>HOUR</span></div>
+          <i>:</i>
+          <div><strong id="minutes">00</strong><span>MIN</span></div>
+          <i>:</i>
+          <div><strong id="seconds">00</strong><span>SEC</span></div>
+        </div>
+        <p class="countdown-copy reveal"><span>현진</span>과 <span>미라</span>의 결혼식이 <strong id="daysCopy">곧</strong> 다가옵니다.</p>
+        <button class="text-button reveal" id="addCalendar" type="button">캘린더에 일정 저장</button>
+      </section>
+
+      <section class="section section--moment">
+        <div class="section-heading reveal">
+          <p class="eyebrow">OUR MOMENT</p>
+          <h2>우리의 한 장</h2>
+        </div>
+        <div class="moment-grid reveal">
+          <button class="moment moment--wide" type="button" data-lightbox="photo" aria-label="사진 크게 보기"></button>
+          <blockquote>
+            <span>“</span>
+            매일의 작은 순간도<br />함께라서 오래 기억될 수 있도록
+          </blockquote>
+          <button class="moment moment--detail" type="button" data-lightbox="paper" aria-label="종이 청첩장 크게 보기"></button>
+        </div>
+        <button class="button button--outline reveal" type="button" data-lightbox="paper">종이 청첩장 보기</button>
+      </section>
+
+      <section class="section section--location">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LOCATION</p>
+          <h2>오시는 길</h2>
+        </div>
+        <div class="venue reveal">
+          <strong>월드컵컨벤션 임페리얼볼룸 홀</strong>
+          <p>서울 마포구 월드컵로 240, 2층<br /><span>서울월드컵경기장 서측</span></p>
+        </div>
+
+        <img class="directions-map reveal" src="assets/directions-map.svg" alt="6호선 월드컵경기장역 2번 출구와 월드컵컨벤션 임페리얼볼룸 위치를 표시한 상세 약도" />
+        <div class="map-links reveal">
+          <a id="naverMapLink" href="https://map.naver.com/p/search/%EC%9B%94%EB%93%9C%EC%BB%B5%EC%BB%A8%EB%B2%A4%EC%85%98" data-app-href="nmap://search?query=%EC%9B%94%EB%93%9C%EC%BB%B5%EC%BB%A8%EB%B2%A4%EC%85%98&amp;appname=wedding-invitation" target="_blank" rel="noreferrer">네이버 지도 앱</a>
+          <a href="https://map.kakao.com/link/search/%EC%9B%94%EB%93%9C%EC%BB%B5%EC%BB%A8%EB%B2%A4%EC%85%98" target="_blank" rel="noreferrer">카카오맵</a>
+        </div>
+
+        <div class="transport reveal">
+          <article>
+            <span>SUBWAY</span>
+            <div><h3>지하철</h3><p><strong>6호선 월드컵경기장역 2번 출구</strong><br />도보 약 3분 · 경기장 서측</p></div>
+          </article>
+          <article>
+            <span>CAR</span>
+            <div><h3>자가용</h3><p>내비게이션에 <strong>월드컵컨벤션</strong> 검색<br />서울월드컵경기장 주차장 이용</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--rsvp">
+        <div class="rsvp-card reveal">
+          <p class="eyebrow">R.S.V.P.</p>
+          <h2>참석 의사 전달</h2>
+          <p>귀한 걸음에 정성을 다해 준비할 수 있도록<br />참석 여부를 알려주시면 감사하겠습니다.</p>
+          <button class="button button--filled" type="button" id="openRsvp">참석 의사 전달하기</button>
+        </div>
+      </section>
+
+      <section class="section section--guestbook">
+        <div class="section-heading reveal">
+          <p class="eyebrow">GUESTBOOK</p>
+          <h2>따뜻한 마음 남기기</h2>
+        </div>
+        <form class="guestbook-form reveal" id="guestbookForm">
+          <label><span>이름</span><input name="name" maxlength="12" required placeholder="성함을 적어주세요" /></label>
+          <label><span>축하 메시지</span><textarea name="message" maxlength="120" required placeholder="두 사람에게 따뜻한 한마디를 남겨주세요"></textarea></label>
+          <button class="button button--filled" type="submit">축하 글 남기기</button>
+          <p class="storage-note" id="storageNote">이 시안에서는 작성한 기기에 안전하게 저장됩니다.</p>
+        </form>
+        <div class="guestbook-list reveal" id="guestbookList"></div>
+      </section>
+
+      <footer class="footer">
+        <p>현진 <span>&amp;</span> 미라</p>
+        <small>2026. 09. 12 · 함께해 주셔서 감사합니다</small>
+        <div class="footer__actions">
+          <button type="button" id="shareButton">초대장 공유</button>
+          <button type="button" id="copyButton">주소 복사</button>
+        </div>
+      </footer>
+    </main>
+
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="배경음악 켜기" aria-pressed="false">
+      <span class="music-toggle__note" aria-hidden="true">♪</span>
+      <span>music</span>
+    </button>
+
+    <div class="modal" id="rsvpModal" hidden>
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="rsvpTitle">
+        <button class="modal__close" type="button" data-close-modal aria-label="닫기">×</button>
+        <p class="eyebrow">R.S.V.P.</p>
+        <h2 id="rsvpTitle">참석 의사 전달</h2>
+        <form id="rsvpForm">
+          <fieldset>
+            <legend>어느 분의 하객이신가요?</legend>
+            <div class="segmented">
+              <label><input type="radio" name="side" value="신랑측" required /><span>신랑측</span></label>
+              <label><input type="radio" name="side" value="신부측" /><span>신부측</span></label>
+            </div>
+          </fieldset>
+          <label><span>성함</span><input name="name" maxlength="12" required placeholder="성함을 적어주세요" /></label>
+          <label><span>참석 인원</span><select name="guests" required><option value="1">1명</option><option value="2">2명</option><option value="3">3명</option><option value="4">4명 이상</option></select></label>
+          <label><span>식사 여부</span><select name="meal" required><option value="예정">식사 예정</option><option value="미정">아직 미정</option><option value="안함">식사 안 함</option></select></label>
+          <label><span>전할 말씀 <small>(선택)</small></span><textarea name="message" maxlength="100" placeholder="간단한 메시지를 남겨주세요"></textarea></label>
+          <button class="button button--filled" type="submit">전달하기</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox__close" type="button" aria-label="사진 닫기">×</button>
+      <img src="assets/original-invitation.png" alt="박현진 이미라 종이 청첩장" />
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function shortText(value, max) {
+      return value is string && value.size() > 0 && value.size() <= max;
+    }
+
+    match /guestbook/{documentId} {
+      allow read: if true;
+      allow create: if
+        request.resource.data.keys().hasOnly(['name', 'message', 'createdAt']) &&
+        shortText(request.resource.data.name, 12) &&
+        shortText(request.resource.data.message, 120) &&
+        shortText(request.resource.data.createdAt, 40);
+      allow update, delete: if false;
+    }
+
+    match /rsvps/{documentId} {
+      allow read, update, delete: if false;
+      allow create: if
+        request.resource.data.keys().hasOnly(['side', 'name', 'guests', 'meal', 'message', 'createdAt']) &&
+        request.resource.data.side in ['신랑측', '신부측'] &&
+        shortText(request.resource.data.name, 12) &&
+        request.resource.data.guests in ['1', '2', '3', '4'] &&
+        request.resource.data.meal in ['예정', '미정', '안함'] &&
+        request.resource.data.message is string && request.resource.data.message.size() <= 100 &&
+        shortText(request.resource.data.createdAt, 40);
+    }
+  }
+}

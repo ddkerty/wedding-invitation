@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="title desc">
+  <title id="title">월드컵컨벤션 상세 약도</title>
+  <desc id="desc">6호선 월드컵경기장역 2번 출구, 서측 주차장, 월드컵컨벤션 임페리얼볼룸 위치를 표시한 약도</desc>
+  <defs>
+    <style>
+      @font-face{font-family:MaruBuri;src:url('fonts/MaruBuri-Regular.otf') format('opentype');font-weight:400}
+      @font-face{font-family:MaruBuri;src:url('fonts/MaruBuri-SemiBold.otf') format('opentype');font-weight:600}
+      text{font-family:MaruBuri,'Malgun Gothic',serif;fill:#514a46}
+      .road{fill:#3d3936}
+      .road-label{fill:#fff;font-size:17px;font-weight:600;letter-spacing:.08em}
+      .small{font-size:15px}
+      .label{font-size:18px;font-weight:600}
+      .micro{font-size:13px}
+      .metro{fill:#aa7958}
+      .metro-text{fill:#9d6c4d;font-size:15px;font-weight:600}
+    </style>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#4d3e37" flood-opacity=".16"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#fff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="718" height="598" rx="14" fill="#fbfaf8" stroke="#ded9d4" stroke-width="2"/>
+  <path d="M20 103H700" class="road" stroke="#3d3936" stroke-width="22" stroke-linecap="round"/>
+  <path d="M158 28V574" class="road" stroke="#3d3936" stroke-width="24" stroke-linecap="round"/>
+  <path d="M558 28V574" class="road" stroke="#3d3936" stroke-width="24" stroke-linecap="round"/>
+  <path d="M20 392H700" class="road" stroke="#3d3936" stroke-width="24" stroke-linecap="round"/>
+  <path d="M20 516H700" class="road" stroke="#3d3936" stroke-width="22" stroke-linecap="round"/>
+
+  <path d="M72 27 202 116 350 215 470 298 695 376" fill="none" stroke="#ae7957" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="102" cy="48" r="16" fill="#fff" stroke="#ae7957" stroke-width="4"/>
+  <text x="102" y="54" class="metro-text" text-anchor="middle">6</text>
+  <circle cx="350" cy="215" r="18" fill="#fff" stroke="#ae7957" stroke-width="4"/>
+  <text x="350" y="221" class="metro-text" text-anchor="middle">6</text>
+  <circle cx="664" cy="365" r="16" fill="#fff" stroke="#ae7957" stroke-width="4"/>
+  <text x="664" y="371" class="metro-text" text-anchor="middle">6</text>
+
+  <text x="43" y="42" class="small">디지털미디어</text>
+  <text x="61" y="63" class="small">시티역</text>
+  <text x="374" y="203" class="label">월드컵경기장역</text>
+  <text x="636" y="338" class="small" text-anchor="middle">마포구청역</text>
+
+  <text x="151" y="72" class="road-label" text-anchor="middle" transform="rotate(-90 151 72)">상암</text>
+  <text x="151" y="263" class="road-label" text-anchor="middle" transform="rotate(90 151 263)">월드컵터널</text>
+  <text x="151" y="565" class="road-label" text-anchor="end" transform="rotate(-90 151 565)">월드컵대교</text>
+  <text x="551" y="230" class="road-label" text-anchor="middle" transform="rotate(90 551 230)">내부순환로</text>
+  <text x="551" y="568" class="road-label" text-anchor="end" transform="rotate(-90 551 568)">성산대교</text>
+
+  <path d="M38 392H18" stroke="#fff" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="47" y="398" class="road-label">DMC</text>
+  <path d="M682 392H702" stroke="#fff" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="672" y="398" class="road-label" text-anchor="end">망원</text>
+  <path d="M38 516H18" stroke="#fff" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="47" y="522" class="road-label">일산</text>
+  <text x="360" y="522" class="road-label" text-anchor="middle">강변북로</text>
+  <path d="M682 516H702" stroke="#fff" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="672" y="522" class="road-label" text-anchor="end">한남대교</text>
+
+  <path d="M280 282C280 238 316 202 360 202s80 36 80 80v73H280Z" fill="#f3f0ec" stroke="#cfc7bf" stroke-width="3" stroke-dasharray="4 5"/>
+  <circle cx="360" cy="282" r="53" fill="#fff" stroke="#b59b8f" stroke-width="4"/>
+  <circle cx="360" cy="282" r="43" fill="#f6f2ee" stroke="#d3c1b9" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="360" y="295" font-family="Georgia,serif" font-size="43" font-weight="600" fill="#9d756a" text-anchor="middle">W</text>
+  <text x="360" y="357" class="micro" text-anchor="middle">서울월드컵경기장 서측</text>
+
+  <path d="m305 220 5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z" fill="#a66f62"/>
+  <text x="268" y="213" class="label">2번 출구</text>
+  <path d="M313 221 338 238" fill="none" stroke="#9f8177" stroke-width="2" stroke-dasharray="3 3"/>
+
+  <rect x="243" y="270" width="38" height="38" rx="19" fill="#403b38"/>
+  <text x="262" y="296" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">P</text>
+  <text x="218" y="325" class="micro">서측 주차장</text>
+  <rect x="286" y="265" width="11" height="11" fill="#403b38"/>
+  <text x="302" y="276" class="micro">버스</text>
+
+  <g filter="url(#shadow)">
+    <path d="M175 330h174v91H175Z" fill="#fff" stroke="#9f9189" stroke-width="2"/>
+    <path d="M349 350 374 336v39l-25 14Z" fill="#fff" stroke="#9f9189" stroke-width="2"/>
+  </g>
+  <text x="262" y="354" class="small" text-anchor="middle">월드컵컨벤션</text>
+  <text x="262" y="380" class="label" text-anchor="middle">임페리얼볼룸 홀</text>
+  <text x="262" y="405" class="small" text-anchor="middle">2층</text>
+
+  <rect x="400" y="433" width="12" height="12" fill="#403b38"/>
+  <text x="420" y="444" class="small">마포농수산물시장</text>
+  <text x="88" y="551" class="micro" text-anchor="middle">월드컵대교 방면</text>
+</svg>
